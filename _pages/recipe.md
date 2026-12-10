@@ -246,3 +246,25 @@ Icing
 - Spread the icing over the warm rolls and serve immediately.
 
 <hr>
+
+### Brown bread
+  
+- 225 g wholemeal flour
+- 225 g white flour
+- 1 tsp salt
+- 1 tsp bicarbonate of soda
+- 25 g butter
+- 375 g buttermilk or keffir, whichever
+- 1 egg
+
+#### Recipe
+
+- In one bowl, mix and blend the first four inngredients
+- Make a well in the center of the mix
+- In a second bowl, blend the buttermilk (or keffir) with the egg
+- Bit by bit add the second bowl to the first, hand-mixing as you go, until the dough is soft but not sticky
+- Turn the dough onto a floured surface, make a round and flatten to about 4 cm high
+- Carve a deep cross on the top, the way yer ma used to do it
+- Put in the over at 200 °C for about 15 minutes, until it sounds hollow when tasppend on the base
+- Cool on a wire rack
+  
