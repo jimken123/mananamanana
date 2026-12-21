@@ -16,6 +16,8 @@ We believe in Delia.
 
 <hr>
 
+[Falafel Burgers](####falafel-burgers)
+
 ### Pancake
 
 - Plain flour, sifted - 440 g
@@ -259,12 +261,14 @@ Icing
 
 #### Recipe
 
-- In one bowl, mix and blend the first four inngredients
+- Sprinkle some flour on a breadboard
+- In one bowl, mix and blend the first five ingredients
 - Make a well in the center of the mix
 - In a second bowl, blend the buttermilk (or keffir) with the egg
 - Bit by bit add the second bowl to the first, hand-mixing as you go, until the dough is soft but not sticky
-- Turn the dough onto a floured surface, make a round and flatten to about 4 cm high
+- Turn the dough onto the floured surface, make a round and flatten to about 4 cm high
 - Carve a deep cross on the top, the way yer ma used to do it
-- Put in the over at 200 °C for about 15 minutes, until it sounds hollow when tasppend on the base
+- Put in the oven at 200 °C for about 15 minutes, until it sounds hollow when tapped on the base
 - Cool on a wire rack
-  
+
+<hr>
