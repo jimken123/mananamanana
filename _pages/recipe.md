@@ -16,7 +16,27 @@ We believe in Delia.
 
 <hr>
 
+[Pancake](#pancake)
+
+[Crumble](#crumble)
+
 [Falafel Burgers](#falafel-burgers)
+
+[Cheese omelette](#cheese-omelette)
+
+[Thai prawn curry](#thai-prawn-curry)
+
+[Teriyaki chicken](#teriyaki-chicken)
+
+[Spicy chicken & avocado wrap](#spicy-chicken-avocado-wrap)
+
+[Saoirse's salad](#saoirses-salad)
+
+[Cinnamon Rolls](#cinnamon-rolls)
+
+[Brown bread](#brown-bread)
+
+<hr>
 
 ### Pancake
 
@@ -133,6 +153,7 @@ grated
 - Serve with rice and steamed veg.
 
 #### To serve
+
 - 1 tbsp sesame seeds
 to serve
 - 4 spring onions
