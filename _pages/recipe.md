@@ -16,7 +16,7 @@ We believe in Delia.
 
 <hr>
 
-[Falafel Burgers](####falafel-burgers)
+[Falafel Burgers](#falafel-burgers)
 
 ### Pancake
 
