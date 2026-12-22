@@ -16,6 +16,7 @@ We believe in Delia.
 
 <hr>
 
+|
 [Pancake](#pancake)
 | 
 [Crumble](#crumble)
@@ -35,6 +36,7 @@ We believe in Delia.
 [Cinnamon Rolls](#cinnamon-rolls)
 |
 [Brown bread](#brown-bread)
+|
 
 <hr>
 
@@ -190,6 +192,13 @@ or spring greens, to serve
 Saoirse has invented a salad recipe.
 
 ![yo yo](/img/2026/saoirse-salad.jpg)
+
+- get lettuce
+- put vinegar in
+- cut some cheese
+- cut cucumber
+- cut avocado
+- the peanuts
 
 <hr>
 
