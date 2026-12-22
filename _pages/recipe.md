@@ -232,37 +232,25 @@ Icing
 ##### Dough
 
 - Blend milk and warmed butter.
-
 - Mix in yeast until it dissolves.
-
 - Add the sugar, flour, salt, and egg.
-
 - Whisk together.
-
 - Transfer dough to a lightly floured surface. 
-
 - Knead the dough for 3-5 minutes.
-
 - Place in a lightly greased bowl and cover loosely for 10 minutes.
-
 - Roll dough out into a rectangle.
 
 ##### Filling
 
 - Spread the softened butter on top.
-
 - Mix together the cinnamon and brown sugar.
-
 - Sprinkle it over the dough.
 
 ##### Rising
 
 - Roll up the dough into a log.
-
 - Cut into 10–12 even rolls.
-
 - Transfer to a lightly greased baking tray.
-
 - Cover with a kitchen towel and leave in a warm place for 60–90 minutes.
 
 ##### Icing
@@ -272,9 +260,7 @@ Icing
 ##### Baking
 
 - Bake the rolls for 10-27 minutes at 190°C, until lightly browned.
-
 - Transfer to a wire rack.
-
 - Spread the icing over the warm rolls and serve immediately.
 
 <hr>
