@@ -206,17 +206,17 @@ Saoirse has invented a salad recipe.
 
 Dough
 
+- 180 ml milk
+- 43 g warmed butter
+- 1 standard packet yeast
 - 50 g granulated sugar
 - 344 g all-purpose flour
 - 1/2 teaspoon salt
-- 180 ml milk
-- 43 g butter
-- 1 standard packet yeast
 - 1 large egg
 
 Filling
 
-- 43 g butter, softened
+- 43 g butter, melted
 - 67 g brown sugar
 - 1 Tablespoon cinnamon
 
@@ -231,20 +231,21 @@ Icing
 
 ##### Dough
 
-- Blend milk and warmed butter.
+- Lightly flour a breadboard.
+- Blend milk and butter.
 - Mix in yeast until it dissolves.
 - Add the sugar, flour, salt, and egg.
-- Whisk together.
-- Transfer dough to a lightly floured surface. 
+- Hand blend together.
 - Knead the dough for 3-5 minutes.
 - Place in a lightly greased bowl and cover loosely for 10 minutes.
-- Roll dough out into a rectangle.
+- Transfer dough to the breadboard.
+- Flatten dough into a rectangle.
 
 ##### Filling
 
-- Spread the softened butter on top.
+- Spread the melted butter over the dough.
 - Mix together the cinnamon and brown sugar.
-- Sprinkle it over the dough.
+- Sprinkle over the dough.
 
 ##### Rising
 
@@ -255,7 +256,7 @@ Icing
 
 ##### Icing
 
-- Whisk cream cheese, butter, glazing sugar, and vanilla.
+- With a fork, blend cream cheese, butter, glazing sugar, and vanilla.
 
 ##### Baking
 
