@@ -268,8 +268,8 @@ Icing
 
 ### Brown bread
   
-- 225 g wholemeal flour
-- 225 g white flour
+- 325 g wholemeal flour
+- 125 g white flour
 - 1 tsp salt
 - 1 tsp bicarbonate of soda
 - 25 g butter
